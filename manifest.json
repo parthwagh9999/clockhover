@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "ClockHover — Time Zone Converter & Scrubber",
+  "version": "1.1.0",
+  "description": "Highlight times on any webpage for DST-accurate local equivalents and scrub 24h meeting overlap across 20+ world cities.",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "ClockHover"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content/clock_tooltip.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
