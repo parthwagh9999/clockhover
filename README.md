@@ -6,6 +6,16 @@
 
 ![ClockHover Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Inline Timezone Hover Pill | 2. Multi-Zone World Board |
+| :---: | :---: |
+| ![1. Inline Timezone Hover Pill](docs/01-overview.png)<br>_Highlight '2:00 PM EST' on any page to see instant local conversion._ | ![2. Multi-Zone World Board](docs/02-action.png)<br>_Compare pinned international hubs cleanly inside one compact board._ |
+
+| 3. Meeting Time Scrubber (+4h) | 4. Pin/Remove Cities & Copy |
+| :---: | :---: |
+| ![3. Meeting Time Scrubber (+4h)](docs/03-controls.png)<br>_Drag the hour scrubber to align overlap windows across pinned cities._ | ![4. Pin/Remove Cities & Copy](docs/04-result.png)<br>_Copy overlapping meeting slots cleanly or reset cities._ |
+
 ## Overview
 Highlight times on any webpage for DST-accurate local equivalents and scrub 24h meeting overlap across 20+ world cities. Built using `Toolbar Action Popup, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -54,6 +64,10 @@ content/
   clock_tooltip.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
